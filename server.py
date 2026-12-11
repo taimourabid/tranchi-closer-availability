@@ -188,6 +188,66 @@ CLOSER_CONFIG = {
             4: "9:00 AM – 12:00 PM EST",  # Fri
         },
     },
+    "1nNvCVhaXZ4Z233hH9pj": {
+        "name": "Brad Romine", "first": "Brad",
+        "cal_id": "bd6B9EKLqrqLzKF6J5Nx", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "NkF46yzejh9y84PF8yaN": {
+        "name": "Chelsea Richardson", "first": "Chelsea",
+        "cal_id": "kyBlbvNigtEwwxmtVH2x", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "msHV3xfJsFJfbPCiIPeM": {
+        "name": "Danny Hansen", "first": "Danny",
+        "cal_id": "kGuL1WcWctwX9WqCLC3v", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "R3NFoLi8ImyvIFvsv82y": {
+        "name": "Giuliana Tranchi", "first": "Giuliana",
+        "cal_id": "vRZX8FLKMX5GJVNoxdqE", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "f2g18DULRxrGJkauEhEq": {
+        "name": "Jessicah Pierce", "first": "Jessicah",
+        "cal_id": "AFoBkbd0vJLU12O4V27i", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "6nHhqedXmOnKhYI3rwD3": {
+        "name": "Kaitlyn Felker", "first": "Kaitlyn",
+        "cal_id": "p90USf4pRV2mvxZndlBm", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "KRYesvzBjaUYQRupv6aL": {
+        "name": "Matisse Bracken", "first": "Matisse",
+        "cal_id": "qwfZhwOIe435HdrDknqo", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "mYNElrSHoI8AKkS3elvF": {
+        "name": "Stacey", "first": "Stacey",
+        "cal_id": "YThOEMupRSRO9dvnfR3k", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:30 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "iXr9MNRUZ4ooXCO22HVt": {
+        "name": "Tarik Zind Hadid", "first": "Tarik",
+        "cal_id": "MsSJwhhz6JNY8bioAFIi", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
+    "eAaRnmsXeKkkAbrfePIK": {
+        "name": "Vitor Alves", "first": "Vitor",
+        "cal_id": "gpvuoZdSW5mhMlWXg59D", "tz_label": "EST",
+        "capacity": 8, "work_range": "10:00 AM – 4:00 PM EST",
+        "off_weekdays": [5, 6],
+    },
 }
 
 # Display order for known closers; new team members appear after these.
