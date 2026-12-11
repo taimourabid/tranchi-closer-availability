@@ -49,17 +49,6 @@ CLOSER_CONFIG = {
             3: "3:30 PM – 10:00 PM MST",  # Thu
         },
     },
-    "CdLTuSPvDCbQBbJ6foHM": {
-        "name": "Cade Pepin", "first": "Cade",
-        "cal_id": "iSttS5Lua4Kxe0d3Tf0g", "tz_label": "EST",
-        "capacity": 8, "work_range": "9:45 AM – 5:15 PM EST",
-        "off_weekdays": [5, 6],
-        "day_ranges": {
-            2: "10:00 AM – 5:00 PM EST",  # Wed
-            3: "10:00 AM – 5:00 PM EST",  # Thu
-            4: "10:00 AM – 5:00 PM EST",  # Fri
-        },
-    },
     "hQqYUjAsLphmPaVxh27l": {
         "name": "Lee Johnson", "first": "Lee",
         "cal_id": "T6XXUuO7b3LAH3Be3SQV", "tz_label": "MST",
@@ -69,47 +58,6 @@ CLOSER_CONFIG = {
             0: "9:15 AM – 6:15 PM MST",  # Mon
             1: "9:15 AM – 6:15 PM MST",  # Tue
             4: "8:45 AM – 4:15 PM MST",  # Fri
-        },
-    },
-    "MAnZbUiIBpBnDL8OM8PQ": {
-        "name": "Harry", "first": "Harry",
-        "cal_id": "umLBhJSvoB8LT6Dyea43", "tz_label": "EST",
-        "capacity": 8, "work_range": "7:00 AM – 2:00 PM EST",
-        "off_weekdays": [],
-        "day_ranges": {
-            0: "7:30 AM – 2:00 PM EST",  # Mon
-            1: "7:30 AM – 2:00 PM EST",  # Tue
-        },
-    },
-    "MJEiaehaH7xeXndSvauP": {
-        "name": "Amir", "first": "Amir",
-        "cal_id": "dMRa4fUQFvT5TV0gLgzx", "tz_label": "EST",
-        "capacity": 8, "work_range": "6:00 PM – 12:00 AM EST",
-        "off_weekdays": [5],
-        "day_ranges": {
-            2: "1:45 PM – 10:00 PM EST",   # Wed
-            3: "6:15 PM – 12:00 AM EST",   # Thu
-            4: "1:45 PM – 8:00 PM EST",    # Fri
-            6: "4:00 PM – 10:00 PM EST",   # Sun
-        },
-    },
-    "lRRjsbYBPoZ1ppLD4Fw1": {
-        "name": "Avery", "first": "Avery",
-        "cal_id": "a9Xf706ORSns9Y7DkqcW", "tz_label": "EST",
-        "capacity": 8, "work_range": "10:15 AM – 4:45 PM EST",
-        "off_weekdays": [0, 1],
-    },
-    "NJnJKQea7HhOm43pwAX9": {
-        "name": "Peter Godwin", "first": "Peter",
-        "cal_id": "292oHXCL3jU42br1i4Cn", "tz_label": "EST",
-        "capacity": 8, "work_range": "10:00 AM – 10:00 PM EST",
-        "off_weekdays": [],
-        "day_ranges": {
-            0: "9:45 AM – 6:45 PM EST",   # Mon
-            1: "9:45 AM – 6:45 PM EST",   # Tue
-            4: "10:00 AM – 6:30 PM EST",  # Fri
-            5: "10:00 AM – 6:00 PM EST",  # Sat
-            6: "2:00 PM – 8:00 PM EST",   # Sun
         },
     },
     "qt3nCz8rsQvTCFeDrNCE": {
@@ -133,16 +81,6 @@ CLOSER_CONFIG = {
             4: "3:15 PM – 9:15 PM EST",  # Fri
         },
     },
-    "0QXG4WmuozFII9i4qgax": {
-        "name": "Caleb Rice", "first": "Caleb",
-        "cal_id": "clKTuP4p0g2pFxj4Dp4V", "tz_label": "EST",
-        "capacity": 8, "work_range": "10:00 AM – 2:00 PM EST",
-        "off_weekdays": [1],
-        "day_ranges": {
-            0: "9:45 AM – 2:00 PM EST",  # Mon
-            6: "1:00 PM – 5:00 PM EST",  # Sun
-        },
-    },
     "L3QuZWoLHezJks67v4F3": {
         "name": "Taha Qureshi", "first": "Taha",
         "cal_id": "v6xmzXV7EqyKRCqwO1Rd", "tz_label": "EST",
@@ -151,17 +89,6 @@ CLOSER_CONFIG = {
         "day_ranges": {
             0: "11:15 AM – 6:45 PM EST",  # Mon
             1: "11:15 AM – 6:45 PM EST",  # Tue
-        },
-    },
-    "reOeBZDHObR3HpDJa13p": {
-        "name": "Gavin Tranchi", "first": "Gavin",
-        "cal_id": "G6j0FITA83fP3OkhGJlE", "tz_label": "PST",
-        "capacity": 8, "work_range": "10:45 AM – 5:00 PM PST",
-        "off_weekdays": [6],
-        "day_ranges": {
-            0: "11:15 AM – 5:15 PM PST",  # Mon
-            1: "11:15 AM – 5:15 PM PST",  # Tue
-            5: "10:45 AM – 4:00 PM PST",  # Sat
         },
     },
     "yGhnkgV8mWBxYJxLl8BK": {
@@ -184,15 +111,6 @@ CLOSER_CONFIG = {
             2: "12:15 PM – 6:15 PM EST",  # Wed
             3: "12:15 PM – 6:15 PM EST",  # Thu
             4: "12:15 PM – 6:15 PM EST",  # Fri
-        },
-    },
-    "xdu1xcDnP3mHQLl8tlW3": {
-        "name": "Irena Tranchi", "first": "Irena",
-        "cal_id": "Y9sUYIbNKpvjRxE8xU0e", "tz_label": "EST",
-        "capacity": 8, "work_range": "9:00 AM – 1:00 PM EST",
-        "off_weekdays": [5, 6],
-        "day_ranges": {
-            2: "9:15 AM – 1:00 PM EST",  # Wed
         },
     },
     "bbkHcYD2A7pwP5RvPhfX": {
@@ -251,37 +169,6 @@ CLOSER_CONFIG = {
             1: "9:45 AM – 3:45 PM PST",   # Tue
         },
     },
-    "D3vcAqRTy4knNE4z8U0M": {
-        "name": "Macaela Tranchi", "first": "Macaela",
-        "cal_id": "Puc1Tpg4AI22oO5rirGZ", "tz_label": "CST",
-        "capacity": 8, "work_range": "11:15 AM – 5:15 PM CST",
-        "off_weekdays": [6],
-        "day_ranges": {
-            0: "11:00 AM – 5:00 PM CST",  # Mon
-            1: "11:00 AM – 5:00 PM CST",  # Tue
-            2: "12:00 PM – 6:00 PM CST",  # Wed
-        },
-    },
-    "ci6R1tRHjTJbYr9J046P": {
-        "name": "Mark Goodin", "first": "Mark",
-        "cal_id": "6F1wwBeCUEFmmo43Sywx", "tz_label": "EST",
-        "capacity": 8, "work_range": "10:45 AM – 5:00 PM EST",
-        "off_weekdays": [5, 6],
-        "day_ranges": {
-            0: "11:15 AM – 5:15 PM EST",  # Mon
-            1: "11:15 AM – 5:15 PM EST",  # Tue
-        },
-    },
-    "yyzKQkTQxd3Sx3I4KzQx": {
-        "name": "Marc Coloma", "first": "Marc",
-        "cal_id": "1rhNvCSBnOikFJ91KN7w", "tz_label": "PST",
-        "capacity": 8, "work_range": "1:00 PM – 6:00 PM PST",
-        "off_weekdays": [5, 6],
-        "day_ranges": {
-            0: "1:30 PM – 6:00 PM PST",   # Mon
-            1: "1:30 PM – 6:00 PM PST",   # Tue
-        },
-    },
     "6qhQEaHAmRS8SfXeYpNl": {
         "name": "Alex Wheeler", "first": "Alex",
         "cal_id": "sGvmUKiYgCIdb6db4SgD", "tz_label": "EST",
@@ -292,12 +179,6 @@ CLOSER_CONFIG = {
             1: "9:45 AM – 3:45 PM EST",   # Tue
         },
     },
-    "TGcnIzE8QkZGtAPWdMeN": {
-        "name": "George Larsen", "first": "George",
-        "cal_id": "F9PSclTSoIhKd3bs2uRE", "tz_label": "PST",
-        "capacity": 8, "work_range": "9:00 AM – 10:00 PM PST",
-        "off_weekdays": [6],
-    },
     "lRlbp4tPLtTplxZHS22O": {
         "name": "Emily Layne", "first": "Emily",
         "cal_id": "AbdF0aBBw6c8eYQQeRCr", "tz_label": "EST",
@@ -306,12 +187,6 @@ CLOSER_CONFIG = {
         "day_ranges": {
             4: "9:00 AM – 12:00 PM EST",  # Fri
         },
-    },
-    "qnm8XMoAjIJdlwXpxMGV": {
-        "name": "Luke Zonka", "first": "Luke",
-        "cal_id": "WnKe7pHCL6O446qI7mHG", "tz_label": "EST",
-        "capacity": 8, "work_range": "6:00 PM – 1:00 AM EST",
-        "off_weekdays": [4, 5, 6],
     },
 }
 
